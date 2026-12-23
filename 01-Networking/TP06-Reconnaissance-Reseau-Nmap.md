@@ -8,6 +8,7 @@
 
 **Domaines :** Sécurité réseau · Reconnaissance · Durcissement des systèmes
 
+
 ---
 
 ## 1. Synthèse de l'analyse
@@ -119,7 +120,7 @@ flowchart TD
 nmap --version
 ```
 
-![Vérification de la version de Nmap](images/tp06-nmap-version.webp)
+![Vérification de la version de Nmap](images/tp06-nmap-version.png)
 
 **Résultat :** Nmap 7.98, compilé pour une plateforme Linux x86-64, avec notamment le support de libpcap, OpenSSL et IPv6.
 
@@ -140,7 +141,7 @@ PORT     STATE SERVICE VERSION
 8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.4)
 ```
 
-![Reconnaissance préliminaire du port 8000](images/tp06-scan-preliminaire.webp)
+![Reconnaissance préliminaire du port 8000](images/tp06-scan-preliminaire.png)
 
 **Analyse :** le service HTTP est accessible depuis le point de scan local. La détection de version fournit des informations sur la technologie utilisée.
 
@@ -162,7 +163,7 @@ PORT     STATE  SERVICE
 8081/tcp closed blackice-icecap
 ```
 
-![État initial des ports TCP](images/tp06-scan-initial.webp)
+![État initial des ports TCP](images/tp06-scan-initial.png)
 
 | Port | État initial |
 |---|---|
