@@ -393,17 +393,6 @@ L'expérimentation a été réalisée exclusivement dans un environnement simul�
 - [x] Réapplication de l'ACL.
 - [x] Sauvegarde de la configuration IOS.
 
-### Axes de validation complémentaires
-
-- [ ] Capture du dernier test ICMP après réactivation.
-- [ ] Analyse des paquets en mode Simulation.
-- [ ] Filtrage par protocole et port avec une ACL étendue.
-- [ ] Validation des communications dans le sens inverse.
-- [ ] Analyse des mécanismes de journalisation.
-- [ ] Vérification d'une politique de filtrage IPv6.
-
-Les résultats obtenus dans Cisco Packet Tracer ne permettent pas de conclure à l'efficacité d'une politique équivalente dans toutes les conditions d'une infrastructure réelle.
-
 ## 9. Compétences techniques mobilisées
 
 | Domaine | Compétences |
