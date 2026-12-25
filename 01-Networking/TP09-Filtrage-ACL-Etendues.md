@@ -37,7 +37,7 @@ Le premier switch, SW1, relie les postes clients PC1 et PC2. Le second switch, S
 
 Le routeur assure l'interconnexion entre les deux parties de l'infrastructure.
 
-![Topologie réseau du laboratoire](images/tp09-topologie.png)
+![Topologie réseau](images/tp09-topologie.png)
 
 *Figure 1 – Architecture réseau réalisée sous Cisco Packet Tracer.*
 
