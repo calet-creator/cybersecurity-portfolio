@@ -1,12 +1,8 @@
 
 # TP12 — Sécurisation DHCP avec DHCP Snooping
 
-**Formation :** Bachelor 3 Cybersécurité — Préparation CCNA  
-**Date :** 27 décembre 2026  
-**Environnement :** Cisco Packet Tracer  
-**Quiz :** 8/10
 
----
+
 
 ## 1. Contexte
 
