@@ -37,7 +37,7 @@ Tous les tests sont réalisés dans un environnement simulé et autorisé.
 
 ### Topologie du laboratoire
 
-![Topologie du laboratoire](images/01-topologie.png)
+![Topologie du laboratoire](images/tp12-topologie-reseau.png)
 
 Les quatre liens apparaissent actifs sur la capture. Le port Fa0/1 est également confirmé par la table Binding.
 
@@ -171,7 +171,7 @@ La configuration a ensuite permis d'observer l'adresse `192.168.10.100` avec un 
 ipconfig
 ```
 
-![Configuration IPv4](images/02-adressage.png)
+![Configuration IPv4](images/tp12-adressage.png)
 
 | Paramètre | Valeur observée |
 |---|---|
@@ -185,7 +185,7 @@ ipconfig
 ping 192.168.10.2
 ```
 
-![Test de connectivité](images/03-ping.png)
+![Test de connectivité](images/tp12-ping.png)
 
 Résultats :
 
@@ -244,7 +244,7 @@ Le port du serveur Rogue doit rester non fiable, conformément au comportement p
 show ip dhcp snooping
 ```
 
-![Vérification DHCP Snooping](images/04-snooping.png)
+![Vérification DHCP Snooping](images/tp12-snooping.png)
 
 La capture confirme :
 
@@ -301,7 +301,7 @@ La cause exacte de la table initialement vide et l'état final de l'Option 82 ne
 show ip dhcp snooping binding
 ```
 
-![Table DHCP Snooping Binding](images/tp12dhcp-binding.png)
+![Table DHCP Snooping Binding](images/tp12-dhcp-binding.png)
 
 | Champ | Valeur observée |
 |---|---|
@@ -340,7 +340,7 @@ ipconfig /release
 ipconfig /renew
 ```
 
-![Échec de renouvellement DHCP](images/tp12echec dhcp.png)
+![Échec de renouvellement DHCP](images/tp12-echec-dhcp.png)
 
 Résultat observé :
 
