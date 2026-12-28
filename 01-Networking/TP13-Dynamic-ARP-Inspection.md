@@ -7,7 +7,7 @@
 | Domaine | Network Security / Blue Team |
 | Environnement | Cisco Packet Tracer |
 | Certification préparée | CCNA 200-301 |
-| Statut | Validation pratique partielle |
+
 
 ---
 
